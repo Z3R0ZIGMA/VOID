@@ -2,7 +2,9 @@
 
 You are the last light in the dark. Your light fades every second. Gather motes to keep burning, and keep away from what is drawn to your glow.
 
-**Play:** open `index.html` in any modern browser. It's a single file with no dependencies.
+**Play online:** https://z3r0zigma.github.io/VOID/
+
+**Play offline:** download `index.html` from the [latest release](https://github.com/Z3R0ZIGMA/VOID/releases/latest) and open it in any modern browser. It's a single file with no dependencies.
 
 The game has two chapters. Chapter I ends when you fill the dawn bar, and Chapter II ends after 5 minutes. If your light runs out first, you fade and can try that chapter again.
 
@@ -43,3 +45,7 @@ Survive until **dusk**.
 Filling the dawn bar unlocks Chapter II. The menu then lets you continue or pick either chapter. Your progress and best score are saved in your browser.
 
 Both chapters get harder over time, up to a limit. You get a bonus for the light you have left when you complete a chapter.
+
+## License
+
+VOID is released under the [MIT License](LICENSE).

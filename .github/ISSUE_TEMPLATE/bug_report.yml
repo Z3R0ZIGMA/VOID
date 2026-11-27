@@ -1,0 +1,33 @@
+name: Bug report
+description: Something in the game doesn't work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be reproduced?
+      placeholder: "1. Start Chapter I\n2. ...\n3. ..."
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter
+      placeholder: I / II / menu
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: e.g. Chrome 131 on Windows 11, Safari on iPhone
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: VOID version
+      description: The release you downloaded, e.g. 1.2.0
